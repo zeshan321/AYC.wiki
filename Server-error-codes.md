@@ -7,3 +7,7 @@
 4: Failed to retrieve videos
 
 5: User not found
+
+6: Invalid password
+
+7: Not authorized to download
