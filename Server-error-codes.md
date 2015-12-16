@@ -13,3 +13,5 @@
 8: Not authorized to view this page
 
 9: Unable to create
+
+10: Create already exists
