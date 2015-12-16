@@ -10,4 +10,6 @@
 
 6: Invalid password
 
-7: Not authorized to download
+8: Not authorized to view this page
+
+9: Unable to create
