@@ -17,3 +17,5 @@
 10: Create already exists
 
 11: Incorrect login
+
+12: Password length > 20
